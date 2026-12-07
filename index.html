@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artist Portfolio & Gallery</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #fafafa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: #fff;
+      padding: 2rem 5%;
+      border-bottom: 1px solid #eaeaea;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #555;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #000;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 5%;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .art-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .art-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .art-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .art-info {
+      padding: 1.2rem;
+    }
+
+    .art-info h2 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+
+    .art-info p {
+      font-size: 0.85rem;
+      color: #777;
+    }
+
+    /* About & Contact Sections */
+    section.info-section {
+      background: #fff;
+      padding: 2.5rem;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      margin-bottom: 2rem;
+    }
+
+    section.info-section h2 {
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #888;
+      font-size: 0.85rem;
+      border-top: 1px solid #eaeaea;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Studio Canvas</h1>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Artwork Gallery -->
+    <section id="gallery" class="gallery-grid">
+      <article class="art-card">
+        <img src="https://picsum.photos/id/1015/600/600" alt="Mountain Valley">
+        <div class="art-info">
+          <h2>Silent Valley</h2>
+          <p>Oil on Canvas &bull; 24" &times; 36" &bull; 2025</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <img src="https://picsum.photos/id/1018/600/600" alt="Misty Peaks">
+        <div class="art-info">
+          <h2>Morning Fog</h2>
+          <p>Acrylic on Wood &bull; 18" &times; 24" &bull; 2025</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <img src="https://picsum.photos/id/1039/600/600" alt="Forest Waterfall">
+        <div class="art-info">
+          <h2>Emerald Cascade</h2>
+          <p>Watercolor &bull; 12" &times; 16" &bull; 2026</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <img src="https://picsum.photos/id/1043/600/600" alt="Autumn Woods">
+        <div class="art-info">
+          <h2>Golden Canopy</h2>
+          <p>Mixed Media &bull; 30" &times; 30" &bull; 2026</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <img src="https://picsum.photos/id/1050/600/600" alt="Coastal Cliffs">
+        <div class="art-info">
+          <h2>Tidal Horizon</h2>
+          <p>Oil on Linen &bull; 20" &times; 24" &bull; 2026</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <img src="https://picsum.photos/id/106/600/600" alt="Blossoms">
+        <div class="art-info">
+          <h2>Spring Ephemera</h2>
+          <p>Pastel on Paper &bull; 11" &times; 14" &bull; 2026</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="info-section">
+      <h2>About the Artist</h2>
+      <p>
+        Exploring light, texture, and natural landscapes through traditional mediums. 
+        Each piece is created in-studio using archival-grade pigments and surfaces. 
+        Original works and limited-edition prints are available upon inquiry.
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="info-section">
+      <h2>Inquiries & Commissions</h2>
+      <p>Email: <strong>artist@example.com</strong></p>
+      <p>Instagram: <strong>@studiocanvas_art</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Studio Canvas. All rights reserved.
+  </footer>
+
+</body>
+</html>
