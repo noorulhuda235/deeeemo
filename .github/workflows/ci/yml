@@ -1,1 +1,67 @@
+site:
+  title: "Artist Portfolio & Gallery"
+  brand_name: "Studio Canvas"
+  copyright: "© 2026 Studio Canvas. All rights reserved."
 
+navigation:
+  - label: "Gallery"
+    url: "#gallery"
+  - label: "About"
+    url: "#about"
+  - label: "Contact"
+    url: "#contact"
+
+gallery:
+  - title: "Silent Valley"
+    medium: "Oil on Canvas"
+    dimensions: "24\" × 36\""
+    year: 2025
+    image_url: "https://picsum.photos/id/1015/600/600"
+    alt_text: "Mountain Valley"
+
+  - title: "Morning Fog"
+    medium: "Acrylic on Wood"
+    dimensions: "18\" × 24\""
+    year: 2025
+    image_url: "https://picsum.photos/id/1018/600/600"
+    alt_text: "Misty Peaks"
+
+  - title: "Emerald Cascade"
+    medium: "Watercolor"
+    dimensions: "12\" × 16\""
+    year: 2026
+    image_url: "https://picsum.photos/id/1039/600/600"
+    alt_text: "Forest Waterfall"
+
+  - title: "Golden Canopy"
+    medium: "Mixed Media"
+    dimensions: "30\" × 30\""
+    year: 2026
+    image_url: "https://picsum.photos/id/1043/600/600"
+    alt_text: "Autumn Woods"
+
+  - title: "Tidal Horizon"
+    medium: "Oil on Linen"
+    dimensions: "20\" × 24\""
+    year: 2026
+    image_url: "https://picsum.photos/id/1050/600/600"
+    alt_text: "Coastal Cliffs"
+
+  - title: "Spring Ephemera"
+    medium: "Pastel on Paper"
+    dimensions: "11\" × 14\""
+    year: 2026
+    image_url: "https://picsum.photos/id/106/600/600"
+    alt_text: "Blossoms"
+
+about:
+  heading: "About the Artist"
+  bio: >
+    Exploring light, texture, and natural landscapes through traditional mediums. 
+    Each piece is created in-studio using archival-grade pigments and surfaces. 
+    Original works and limited-edition prints are available upon inquiry.
+
+contact:
+  heading: "Inquiries & Commissions"
+  email: "artist@example.com"
+  instagram: "@studiocanvas_art"
